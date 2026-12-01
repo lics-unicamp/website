@@ -533,6 +533,7 @@ select option:checked {
 
 /* Spacing lives on the section (padding), not on headings, so margins never collapse into the black page background */
 .cust-events-section {
+    display: flow-root; /* contains the last child's bottom margin (e.g. the "no upcoming events" paragraph) */
     padding-top: 3.5rem;
 }
 
