@@ -51,6 +51,9 @@ events-range-years: "{{ .From }} de {{ .FromYear }} a {{ .To }} de {{ .ToYear }}
 events-count:
   one: "{{ .Count }} evento"
   other: "{{ .Count }} eventos"
+events-count-talks:
+  one: "{{ .Count }} palestra"
+  other: "{{ .Count }} palestras"
 events-signup: "Inscreva-se"
 events-signup-soon: "Inscrições em breve"
 events-ended: "Este evento já aconteceu."
