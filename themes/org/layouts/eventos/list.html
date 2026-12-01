@@ -93,7 +93,7 @@
                     {{- if eq ($a.Format "2006-01") ($b.Format "2006-01") }}{{ $range = T "events-range-month" (dict "Month" ($b | time.Format "January") "Year" $b.Year) }}
                     {{- else if eq $a.Year $b.Year }}{{ $range = T "events-range-months" (dict "From" ($a | time.Format "January") "To" ($b | time.Format "January") "Year" $b.Year) }}
                     {{- else }}{{ $range = T "events-range-years" (dict "From" ($a | time.Format "January") "FromYear" $a.Year "To" ($b | time.Format "January") "ToYear" $b.Year) }}{{ end }}
-                    {{- with partial "event/series-description.html" $last.Params.series }}{{ . }}, {{ end }}{{ $range }}, {{ T "events-count" (len $items) -}}
+                    {{- with partial "event/series-description.html" $last.Params.series }}{{ . }}, {{ end }}{{ $range }}, {{ T (cond (ne $series "") "events-count-talks" "events-count") (len $items) -}}
                 </p>
             </header>
             <ol class="cust-event-list list-unstyled">

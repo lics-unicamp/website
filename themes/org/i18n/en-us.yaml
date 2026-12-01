@@ -51,6 +51,9 @@ events-range-years: "{{ .From }} {{ .FromYear }} to {{ .To }} {{ .ToYear }}"
 events-count:
   one: "{{ .Count }} event"
   other: "{{ .Count }} events"
+events-count-talks:
+  one: "{{ .Count }} talk"
+  other: "{{ .Count }} talks"
 events-signup: "Sign up"
 events-signup-soon: "Sign-up opens soon"
 events-ended: "This event has already taken place."
