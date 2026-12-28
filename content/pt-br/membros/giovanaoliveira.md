@@ -1,6 +1,6 @@
 ---
-title: "Giovana Oliveira"
-description: "Em breve, mais informações."
+title: "Giovana Oliveira G."
+description: "É interessada em tecnologia, física, inglês e um pouco de matemática... Porém sua maior satisfação é poder ajudar os outros a evoluírem em suas aspirações. Gosta de esportes, então se um dia quiser praticar algo e precisar de companhia, pode chamar a Gi."
 cargo: "associate"
 github: ""
 linkedin: ""
@@ -14,4 +14,4 @@ badges:
 translationKey: "member_giovanaoliveira"
 ---
 ## Sobre
-Não há nada por aqui ¯\_(ツ)_/¯
+Estudante de Sistemas de Informação na Faculdade de Tecnologia (Unicamp, Limeira/SP).
