@@ -1,6 +1,6 @@
 ---
 title: "Giovana Oliveira"
-description: "More information coming soon."
+description: "She's interested in technology, physics, English, and a little bit of math... But her greatest satisfaction is helping others achieve their aspirations. She enjoys sports, so if you ever want to play something and need company, you can call Gi."
 cargo: "associate"
 github: ""
 linkedin: ""
@@ -13,5 +13,5 @@ badges:
   - ""
 translationKey: "member_giovanaoliveira"
 ---
-## Sobre
-Não há nada por aqui ¯\_(ツ)_/¯
+## About
+Information System Student at School of Technology (Unicamp, Limeira/SP,Brazil)
